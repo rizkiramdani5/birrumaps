@@ -8,6 +8,10 @@ Peta lapangan offline untuk Android: buka peta PDF dan MBTiles tanpa internet, l
 
 Link di atas selalu mengarah ke versi terbaru.
 
+## Peta contoh
+
+Ingin mencoba tanpa peta sendiri? Unduh **[contoh-peta-RHN.pdf](https://github.com/rizkiramdani5/birrumaps/releases/download/v1.0.0/contoh-peta-RHN.pdf)** (3,6 MB, GeoPDF citra satelit), simpan di HP, lalu di BirruMaps ketuk **Impor peta** dan pilih file itu. Peta langsung tampil di lokasi yang benar.
+
 ## Cara memasang
 
 1. Buka link unduhan di HP Android dengan Chrome.
